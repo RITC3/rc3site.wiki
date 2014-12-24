@@ -7,3 +7,7 @@ rc3.club Wiki
 [PYTHON TAGS - about python tags in the HTML](pytags)
 
 [PRODUCTION - Setting up a server to run the site from scratch](production)
+
+[DATABASE - Information on how the database is set up](database)
+
+[VIEWS - Explains current application views in app/views.py](views)

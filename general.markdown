@@ -59,12 +59,12 @@ The main application is located in the app/ directory
     - class Add_Subscriber - add someone to the mailing list (expand on this in the future)
     - class Permission_User - change user permissions
     - Send_Newsletter - send out the newsletter to specified places (broken right now)
-- models.py - database model definition and methods, the while database is explained in the database section of the wiki
+- models.py - database model definition and methods, the while database is explained in the [database section](database) of the wiki
     - User - a user of the site
     - Post - a post on the site (when posting board is implemented)
     - Challenge - a challenge on the site
     - Score - a score for a user/challenge
-- views.py - defines how the website works, see the views wiki page for a guide on how to add a new page
+- views.py - defines how the website works, see the [views wiki page](views) for a guide on how to add a new page
     - Handles authorization
 
 Application Layout - HTML
