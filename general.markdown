@@ -29,5 +29,44 @@ Setup Files
 
 Application Database
 --------------------
-- app.db - Sqlite3 database will all information, see app/models.py for database information, or you can query the database directly
+- app.db - sqlite3 database will all information, see app/models.py for database information, or you can query the database directly
 - db_repository - migration database
+
+Application Layout - Python
+---------------------------
+The main application is located in the app/ directory
+- __init__.py - application setup
+    - Initial app and database setup/connection
+    - Google OAuth2 setup
+    - Logging setup w/ mail
+    - import views, models starts the application
+- decorators.py - threading for the server
+- emails.py - responsible for anything involving emailing
+    - send_async_email - spawn a thread the send an email
+    - send_email - setup the email to send then send it with send_async_email
+    - send_welcome - sends the RC3 welcome message to new users
+    - send_newsletter - not finished, will send newsletter
+    - contact_us - users can send us emails, this is the method to do it
+- facebook.py - facebook posting ability (NOT IMPLEMENTED)
+- forms.py - definitions of forms that are used on the site
+    - get_sorted_userlist - returns sorted list of users based on username or nickname if it is different than the username
+    - class MultiCheckboxField - checkboxes support
+    - class LoginForm - not used (for now)
+    - class EditForm - for editing your profile
+    - class Edit_Challenge - for editing challenges
+    - class ContactUs - form to contact the RC3 eboard
+    - class Create_Challenge - for creating challenges
+    - class Add_Subscriber - add someone to the mailing list (expand on this in the future)
+    - class Permission_User - change user permissions
+    - Send_Newsletter - send out the newsletter to specified places (broken right now)
+- models.py - database model definition and methods, the while database is explained in the database section of the wiki
+    - User - a user of the site
+    - Post - a post on the site (when posting board is implemented)
+    - Challenge - a challenge on the site
+    - Score - a score for a user/challenge
+- views.py - defines how the website works, see the views wiki page for a guide on how to add a new page
+    - Handles authorization
+
+Application Layout - HTML
+-------------------------
+Coming soon ;)
