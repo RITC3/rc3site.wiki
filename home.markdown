@@ -2,8 +2,6 @@ rc3.club Wiki
 =============
 [GENERAL - All about the layout](general)
 
-[TODO - We have work to do boys!](todo)
-
 [CHANGELOG - What got updated when](changelog)
 
 [PYTHON TAGS - about python tags in the HTML](pytags)
